@@ -17,7 +17,7 @@
 <rect x="78" y="172" width="44" height="3" rx="1.5" fill="url(#g)"/>
 <circle cx="86" cy="206" r="4.5" fill="#4285f4"/><circle cx="100" cy="206" r="4.5" fill="#ea4335"/><circle cx="114" cy="206" r="4.5" fill="#fbbc05"/><circle cx="128" cy="206" r="4.5" fill="#34a853"/>
 <text x="148" y="212" fill="#e6edf3" font-size="21" font-weight="500">Google Student Ambassador</text>
-<text x="78" y="248" fill="#8b949e" font-size="15" letter-spacing=".4">UPES (AI/ML)  ·  IIT Madras</text>
+<text x="78" y="248" fill="#8b949e" font-size="15" letter-spacing=".4">  IIT Madras(AI/ML) </text>
 </g>
 <rect y="296" width="1280" height="4" fill="url(#g)"/>
 </svg>
