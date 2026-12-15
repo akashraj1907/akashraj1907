@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Akash Raj, Google Student Ambassador">
+<title>Akash Raj · Google Student Ambassador</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#4285f4"/><stop offset=".33" stop-color="#ea4335"/><stop offset=".66" stop-color="#fbbc05"/><stop offset="1" stop-color="#34a853"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e16"/><stop offset="1" stop-color="#101829"/></linearGradient>
+<radialGradient id="g1" cx=".86" cy=".25" r=".55"><stop offset="0" stop-color="#4285f4" stop-opacity=".30"/><stop offset="1" stop-color="#4285f4" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".6" cy="1.05" r=".5"><stop offset="0" stop-color="#ea4335" stop-opacity=".10"/><stop offset="1" stop-color="#ea4335" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".03"/></pattern>
+<linearGradient id="nm" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9cdf5"/></linearGradient>
+<style>@keyframes pulse{0%,100%{opacity:.8;transform:scale(1)}50%{opacity:1;transform:scale(1.07)}}.star{transform-origin:1052px 150px;animation:pulse 4.5s ease-in-out infinite}</style>
+</defs>
+<rect width="1280" height="300" rx="16" fill="url(#bg)"/><rect width="1280" height="300" rx="16" fill="url(#grid)"/>
+<rect width="1280" height="300" rx="16" fill="url(#g1)"/><rect width="1280" height="300" rx="16" fill="url(#g2)"/>
+<circle cx="1052" cy="150" r="118" fill="none" stroke="#fff" stroke-opacity=".05"/><circle cx="1052" cy="150" r="82" fill="none" stroke="#fff" stroke-opacity=".06"/>
+<g class="star"><path d="M1052 82C1055 120 1074 139 1112 142 1074 145 1055 164 1052 202 1049 164 1030 145 992 142 1030 139 1049 120 1052 82Z" fill="#8ab4f8"/></g>
+<g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<text x="76" y="150" fill="url(#nm)" font-size="84" font-weight="700" letter-spacing="-2.5">Akash Raj</text>
+<rect x="78" y="172" width="44" height="3" rx="1.5" fill="url(#g)"/>
+<circle cx="86" cy="206" r="4.5" fill="#4285f4"/><circle cx="100" cy="206" r="4.5" fill="#ea4335"/><circle cx="114" cy="206" r="4.5" fill="#fbbc05"/><circle cx="128" cy="206" r="4.5" fill="#34a853"/>
+<text x="148" y="212" fill="#e6edf3" font-size="21" font-weight="500">Google Student Ambassador</text>
+<text x="78" y="248" fill="#8b949e" font-size="15" letter-spacing=".4">UPES (AI/ML)  ·  IIT Madras</text>
+</g>
+<rect y="296" width="1280" height="4" fill="url(#g)"/>
+</svg>
