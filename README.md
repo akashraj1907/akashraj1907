@@ -1,11 +1,11 @@
 <div align="center">
 
-  <!-- PREMIUM GRADIENT HEADLINER -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:1a233a,70:4285F4,100:9B72CB&height=220&section=header&text=Akash%20Raj&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=%E2%9C%A8%20Google%20Gemini%20Student%20Ambassador%20%7C%20IIT%20Madras%20%E2%80%A2%20AI%2FML%20%26%20DA&descAlignY=58&descSize=17" alt="Akash Raj Header" />
+  <!-- DYNAMIC GEMINI HEADLINER -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:1a233a,70:4285F4,100:9B72CB&height=200&section=header&text=Akash%20Raj&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=%E2%9C%A8%20Google%20Gemini%20Student%20Ambassador%20%7C%20IIT%20Madras%20%E2%80%A2%20AI%2FML%20%26%20DA&descAlignY=58&descSize=15" alt="Akash Raj Header" />
 
   <!-- ANIMATED WRITER SUBTITLE -->
   <a href="https://github.com/akashraj1907">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8AB4F8&center=true&vCenter=true&multiline=false&width=750&lines=IITM+AI%2FML+%26+Data+Analytics+%F0%9F%A7%A0;Google+Gemini+Student+Ambassador+%E2%9C%A8;Turning+Ideas+into+Production+Code+%E2%80%94+One+Commit+at+a+Time" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8AB4F8&center=true&vCenter=true&multiline=false&width=550&lines=IITM+AI%2FML+%26+Data+Analytics+%F0%9F%A7%A0;Google+Gemini+Student+Ambassador+%E2%9C%A8;Turning+Ideas+into+Production" alt="Typing SVG" />
   </a>
 
   <br/>
