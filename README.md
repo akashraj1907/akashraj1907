@@ -1,237 +1,104 @@
-<div align="center">
+<img src="hero.gif" width="100%" alt="Akash Raj" />
 
-<!-- ULTRA-ADVANCED VENOM SCI-FI HEADER WITH GEMINI 4-STOP GRADIENT -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:090d16,35:1e1b4b,70:2563eb,100:9333ea&height=230&section=header&text=AKASH%20RAJ&fontSize=56&fontColor=ffffff&stroke=60a5fa&strokeWidth=1&fontAlignY=40&desc=Google%20Student%20Ambassador%20(Gemini)%20%E2%80%A2%20IIT%20Madras%20(AI%2FML%20%E2%80%A2%20DA)&descAlignY=65&descSize=16&animation=twinkling" width="100%" alt="Akash Raj" />
-
-<!-- ANIMATED TYPING SUBTITLE -->
-<a href="https://github.com/akashraj1907">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=8AB4F8&center=true&vCenter=true&width=750&lines=IIT+Madras+%E2%80%A2+AI%2FML+%26+Data+Analytics;Google+Gemini+Student+Ambassador+%E2%80%A2+AI+Community;Engineering+with+C%2C+Python%2C+Java%2C+SQL+%26+Modern+Web;Exploring+Deep+Learning%2C+Data+Pipelines+%26+Cybersecurity" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- BORDERLESS FLOATING ACTION PILLS -->
 <p align="center">
-  <a href="mailto:Akash8294raj@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Akash8294raj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" height="34" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/ROLE-Gemini%20Ambassador-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=161b22" height="34" alt="Gemini Ambassador" />
-  &nbsp;&nbsp;
-  <a href="https://github.com/akashraj1907?tab=followers">
-    <img src="https://img.shields.io/github/followers/akashraj1907?label=FOLLOWERS&style=for-the-badge&color=9333ea&logo=github&logoColor=white&labelColor=161b22" height="34" alt="Followers" />
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=akashraj1907&label=VIEWS&color=2563eb&style=for-the-badge" height="34" alt="Profile Views" />
+  <a href="mailto:akash8294raj@gmail.com"><img src="https://img.shields.io/badge/EMAIL-AKASH8294RAJ%40GMAIL.COM-E62429?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/ROLE-GEMINI%20AMBASSADOR-F5C518?style=for-the-badge&logoColor=white&labelColor=0D1117" alt="Role" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider" />
+<img src="divider.svg" width="100%" alt="" />
 
-</div>
+<img src="sec-identity.svg" width="100%" alt="System Identity" />
 
-<br/>
-
-## ⚡ `<System.Identity />`
-
-> 🚀 **IITM (AI/ML & Data Analytics) • Google Gemini Student Ambassador ✨**
-> 
-> I am a software engineer and AI builder passionate about turning complex mathematical and data-driven ideas into high-performance, working software—whether it's a low-level **C system**, a modern **full-stack web ecosystem**, or an **applied Machine Learning pipeline**.
-> 
+> **IITM (AI/ML & Data Analytics) • Google Gemini Student Ambassador**
+>
+> I am a software engineer and AI builder passionate about turning complex mathematical and data-driven ideas into high-performance, working software, whether it's a low-level **C system**, a modern **full-stack web ecosystem**, or an **applied Machine Learning pipeline**.
+>
 > Backed by a rigorous academic foundation in **AI/ML & Data Analytics from IIT Madras**, I actively lead campus-wide developer workshops, explore next-generation **Google Gemini** models, and architect scalable software solutions.
 
-<pre><code>import gemini
+```python
+import gemini
 from iitm import AI_ML, Data_Analytics
 
 class AkashRaj:
     role       = "Google Gemini Student Ambassador"
-    foundation = "IIT Madras (AI/ML &amp; Data Analytics)"
-    domains    = ["Artificial Intelligence", "Deep Learning", "Data Science", "Core C &amp; Web"]
+    foundation = "IIT Madras (AI/ML & Data Analytics)"
+    domains    = ["Artificial Intelligence", "Deep Learning", "Data Science", "Core C & Web"]
     philosophy = "Turning ideas into production software — one commit at a time."
 
     while learning:
         solve(problem)
-        build(community)</code></pre>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A8%20Google%20Gemini%20Ambassador-Workshops%20%E2%80%A2%20AI%20Tooling%20%E2%80%A2%20Community-2563eb?style=for-the-badge&labelColor=0d1117" height="32" alt="Gemini Focus" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%A7%A0%20IITM%20AI%2FML%20%26%20DA-Deep%20Learning%20%E2%80%A2%20Statistical%20Pipelines-9333ea?style=for-the-badge&labelColor=0d1117" height="32" alt="IITM Focus" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%94%90%20Systems%20%26%20Security-Core%20C%20%E2%80%A2%20AWS%20ML%20%E2%80%A2%20Cryptography-10b981?style=for-the-badge&labelColor=0d1117" height="32" alt="Security Focus" />
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider" />
-
-<br/>
-
-## 🛠️ `<Technology.Architecture />`
-
-<div align="center">
-
-### 💻 Core Languages & Full-Stack Web
+        build(community)
+```
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="65" height="65" alt="C" title="C Programming" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="65" height="65" alt="C++" title="C++" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="65" height="65" alt="Python" title="Python" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="65" height="65" alt="Java" title="Java" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="65" height="65" alt="SQL" title="MySQL / SQL" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="65" height="65" alt="JavaScript" title="JavaScript" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="65" height="65" alt="HTML5" title="HTML5" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" width="65" height="65" alt="CSS3" title="CSS3" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="65" height="65" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/GOOGLE%20GEMINI%20AMBASSADOR-WORKSHOPS%20%E2%80%A2%20AI%20TOOLING%20%E2%80%A2%20COMMUNITY-E62429?style=for-the-badge&labelColor=0D1117" alt="Gemini Ambassador" /><br/>
+  <img src="https://img.shields.io/badge/IITM%20AI%2FML%20%26%20DA-DEEP%20LEARNING%20%E2%80%A2%20STATISTICAL%20PIPELINES-C8102E?style=for-the-badge&labelColor=0D1117" alt="IITM" /><br/>
+  <img src="https://img.shields.io/badge/SYSTEMS%20%26%20SECURITY-CORE%20C%20%E2%80%A2%20AWS%20ML%20%E2%80%A2%20CRYPTOGRAPHY-F5C518?style=for-the-badge&labelColor=0D1117" alt="Systems and Security" />
 </p>
 
-<br/>
+<img src="divider.svg" width="100%" alt="" />
 
-### 🧠 AI, Machine Learning & Data Science
+<img src="sec-tech.svg" width="100%" alt="Technology Architecture" />
+
+| DOMAIN | TOOLS |
+|:--|:--|
+| **Core Languages & Full-Stack Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="44" height="44" alt="C" title="C" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" title="C++" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="44" height="44" alt="Java" title="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="44" height="44" alt="SQL" title="MySQL / SQL" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="44" height="44" alt="HTML5" title="HTML5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" width="44" height="44" alt="CSS3" title="CSS3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" /> |
+| **AI, Machine Learning & Data Science** | <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="44" height="44" alt="Gemini AI" title="Google Gemini AI" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow" title="TensorFlow" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" title="PyTorch" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="44" height="44" alt="Keras" title="Keras" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" title="NumPy" /> <img src="https://cdn.simpleicons.org/pandas/FFFFFF" width="44" height="44" alt="Pandas" title="Pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width="44" height="44" alt="Jupyter" title="Jupyter" /> |
+| **DevOps & Developer Ecosystem** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" /> <img src="https://img.icons8.com/fluency/96/github.png" width="44" height="44" alt="GitHub" title="GitHub" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="44" height="44" alt="Linux" title="Linux" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="44" height="44" alt="Bash" title="Bash" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code" title="VS Code" /> <img src="https://img.icons8.com/color/96/amazon-web-services.png" width="44" height="44" alt="AWS" title="Amazon Web Services" /> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" width="44" height="44" alt="Google Colab" title="Google Colab" /> |
+
+<img src="divider.svg" width="100%" alt="" />
+
+<img src="sec-matrix.svg" width="100%" alt="Contribution Matrix" />
 
 <p align="center">
-  <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="65" height="65" alt="Gemini AI" title="Google Gemini AI" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="65" height="65" alt="TensorFlow" title="TensorFlow" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="65" height="65" alt="PyTorch" title="PyTorch" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="65" height="65" alt="scikit-learn" title="scikit-learn" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="65" height="65" alt="Keras" title="Keras" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="65" height="65" alt="NumPy" title="NumPy" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" width="65" height="65" alt="Pandas" title="Pandas" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="65" height="65" alt="Matplotlib" title="Matplotlib" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width="65" height="65" alt="Jupyter" title="Jupyter" />
-</p>
-
-<br/>
-
-### ☁️ DevOps, Cloud & Developer Ecosystem
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="65" height="65" alt="Git" title="Git" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.icons8.com/fluency/96/github.png" width="65" height="65" alt="GitHub" title="GitHub" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="65" height="65" alt="Linux" title="Linux" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="65" height="65" alt="Bash" title="Bash" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="65" height="65" alt="VS Code" title="VS Code" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.icons8.com/color/96/amazon-web-services.png" width="65" height="65" alt="AWS" title="Amazon Web Services" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" width="65" height="65" alt="Google Colab" title="Google Colab" />
-</p>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider" />
-
-<br/>
-
-## 🐍 `<Contribution.Matrix />`
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashraj1907/akashraj1907/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashraj1907/akashraj1907/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/akashraj1907/akashraj1907/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/akashraj1907/akashraj1907/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-</div>
+</p>
 
-<br/>
+<img src="divider.svg" width="100%" alt="" />
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider" />
+<img src="sec-credentials.svg" width="100%" alt="Competencies and Credentials" />
 
-<br/>
-
-## 🎯 `<Competencies.And.Credentials />`
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-1e1b4b?style=for-the-badge&logo=googlegemini&logoColor=60a5fa" height="32" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Machine_Learning-1e1b4b?style=for-the-badge&logo=tensorflow&logoColor=60a5fa" height="32" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Deep_Learning-1e1b4b?style=for-the-badge&logo=pytorch&logoColor=60a5fa" height="32" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Data_Analytics_%26_Stats-1e1b4b?style=for-the-badge&logo=pandas&logoColor=60a5fa" height="32" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Cybersecurity_%26_Cryptography-1e1b4b?style=for-the-badge&logo=linux&logoColor=60a5fa" height="32" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Full_Stack_Web-1e1b4b?style=for-the-badge&logo=tailwindcss&logoColor=60a5fa" height="32" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Community_Leadership-1e1b4b?style=for-the-badge&logo=google&logoColor=60a5fa" height="32" />
-</div>
-
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-5C0A0A?style=for-the-badge" alt="AI" />
+  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-5C0A0A?style=for-the-badge" alt="ML" />
+  <img src="https://img.shields.io/badge/DEEP%20LEARNING-5C0A0A?style=for-the-badge" alt="DL" />
+  <img src="https://img.shields.io/badge/DATA%20ANALYTICS%20%26%20STATS-5C0A0A?style=for-the-badge" alt="Data analytics" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY%20%26%20CRYPTOGRAPHY-5C0A0A?style=for-the-badge" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/FULL%20STACK%20WEB-5C0A0A?style=for-the-badge" alt="Full stack" />
+  <img src="https://img.shields.io/badge/COMMUNITY%20LEADERSHIP-5C0A0A?style=for-the-badge" alt="Leadership" />
+</p>
 
 <details open>
-  <summary><b>🏆 Verified Certifications &amp; Credentials (Click to Collapse/Expand)</b></summary>
-  <br/>
-  <blockquote>
-    🔹 <b>AWS Foundations: Machine Learning Basics</b> — <i>Amazon Web Services (AWS)</i><br/>
-    🔹 <b>Cybersecurity for Citizens &amp; Professionals</b> — <i>University of Padova, Arqus &amp; CyberActioning</i><br/>
-    🔹 <b>Artificial Intelligence for Everyone</b> — <i>Universiti Malaya</i><br/>
-    🔹 <b>AI Fundamentals: Unleash Your Potential</b> — <i>University of Bristol</i>
-  </blockquote>
+<summary><b>Verified Certifications & Credentials (Click to Collapse/Expand)</b></summary>
+
+<br/>
+
+| CERTIFICATION | ISSUED BY |
+|:--|:--|
+| **AWS Foundations: Machine Learning Basics** | Amazon Web Services (AWS) |
+| **Cybersecurity for Citizens & Professionals** | University of Padova, Arqus & CyberActioning |
+| **Artificial Intelligence for Everyone** | Universiti Malaya |
+| **AI Fundamentals: Unleash Your Potential** | University of Bristol |
+
 </details>
 
-<br/>
+<img src="divider.svg" width="100%" alt="" />
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider" />
+<img src="sec-connect.svg" width="100%" alt="Initialize Connection" />
 
-<br/>
-
-## 🤝 `<Initialize.Connection />`
-
-<div align="center">
-
-<p><i>Always excited to connect with fellow engineers, AI/ML researchers, and builders for hackathons, open-source, and impactful projects!</i></p>
-
-<br/>
+<p align="center"><i>Always excited to connect with fellow engineers, AI/ML researchers, and builders for hackathons, open-source, and impactful projects!</i></p>
 
 <p align="center">
-  <a href="mailto:Akash8294raj@gmail.com">
-    <img src="https://img.icons8.com/fluency/96/gmail-new.png" width="68" height="68" alt="Email Me" title="Email Akash" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/akashraj1907">
-    <img src="https://img.icons8.com/fluency/96/github.png" width="68" height="68" alt="GitHub" title="GitHub Profile" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/akashraj1907?tab=repositories">
-    <img src="https://img.icons8.com/fluency/96/source-code.png" width="68" height="68" alt="Repositories" title="View Repositories" />
-  </a>
+  <img src="arc-reactor.gif" width="170" alt="Arc reactor" />
 </p>
 
 <p align="center">
-  <a href="mailto:Akash8294raj@gmail.com">
-    <img src="https://img.shields.io/badge/DROP%20AN%20EMAIL-Akash8294raj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" height="36" alt="Email Badge" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/akashraj1907">
-    <img src="https://img.shields.io/badge/GITHUB%20PROFILE-akashraj1907-2563eb?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" height="36" alt="GitHub Badge" />
-  </a>
+  <a href="mailto:akash8294raj@gmail.com"><img src="https://img.shields.io/badge/DROP%20AN%20EMAIL-AKASH8294RAJ%40GMAIL.COM-E62429?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+  <a href="https://github.com/akashraj1907"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-AKASHRAJ1907-F5C518?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
 </p>
 
-<!-- ULTRA-ADVANCED MULTI-STOP GEMINI FOOTER WITH SIGNATURE TAGLINE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,35:2563eb,70:1e1b4b,100:090d16&height=135&section=footer&text=Code%20%E2%80%A2%20Train%20%E2%80%A2%20Deploy%20%E2%80%A2%20Repeat&fontSize=20&fontColor=8ab4f8&fontAlignY=72&animation=twinkling" width="100%" alt="Footer Wave" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5C0A0A,100:C8102E&height=90&text=Code%20%E2%80%A2%20Train%20%E2%80%A2%20Deploy%20%E2%80%A2%20Repeat&fontSize=22&fontColor=FFD369&fontAlignY=50&stroke=E62429&strokeWidth=2" width="100%" alt="Code, Train, Deploy, Repeat" />
