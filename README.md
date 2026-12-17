@@ -9,9 +9,9 @@
 
 <img src="sec-identity.svg" width="100%" alt="System Identity" />
 
-> **IITM (AI/ML & Data Analytics) • Google Gemini Student Ambassador**
+> **IITM (AI/ML & Data Analytics)🎓 • ✨️Google Gemini Student Ambassador**
 >
-> I am a software engineer and AI builder passionate about turning complex mathematical and data-driven ideas into high-performance, working software, whether it's a low-level **C system**, a modern **full-stack web ecosystem**, or an **applied Machine Learning pipeline**.
+> I am a Ai/Ml engineer and AI builder passionate about turning complex mathematical and data-driven ideas into high-performance, working software, whether it's a low-level **C system**, a modern **full-stack web ecosystem**, or an **applied Machine Learning pipeline**.
 >
 > Backed by a rigorous academic foundation in **AI/ML & Data Analytics from IIT Madras**, I actively lead campus-wide developer workshops, explore next-generation **Google Gemini** models, and architect scalable software solutions.
 
